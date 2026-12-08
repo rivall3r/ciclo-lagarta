@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alerta da Lagarta-do-Cartucho Simples</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>Alerta da lagarta-do-cartucho</h1>
+<p>Simulação do sistema de monitoramento do relatório final. Os valores iniciais são exemplos: troque pelos seus.</p>
+
+<!-- ===== 1. RISCO EM 24 HORAS ===== -->
+<h2>1. Risco em 24 horas</h2>
+<form oninput="risco()" onsubmit="return false">
+  <label for="cap">Capturas por armadilha nas últimas 24h</label>
+  <input type="number" id="cap" min="0" value="4">
+
+  <label for="vento">Vento sopra das armadilhas em direção à lavoura?</label>
+  <select id="vento">
+    <option value="nao">Não</option>
+    <option value="sim">Sim</option>
+  </select>
+
+  <label for="temp">Temperatura (°C)</label>
+  <input type="number" id="temp" value="27">
+
+  <label for="umid">Umidade do ar (%)</label>
+  <input type="number" id="umid" min="0" max="100" value="72">
+</form>
+<div class="resultado" id="out-risco"></div>
+
+<!-- ===== 2. INDICADORES ===== -->
+<h2>2. Indicadores</h2>
+<form oninput="indicadores()" onsubmit="return false">
+  <label for="iAtac">Plantas atacadas</label>
+  <input type="number" id="iAtac" min="0" value="12">
+  <label for="iAval">Plantas avaliadas</label>
+  <input type="number" id="iAval" min="0" value="100">
+  <label for="iTotCap">Total de mariposas capturadas</label>
+  <input type="number" id="iTotCap" min="0" value="42">
+  <label for="iNArm">Número de armadilhas</label>
+  <input type="number" id="iNArm" min="0" value="6">
+  <label for="iAnt">Capturas anteriores</label>
+  <input type="number" id="iAnt" min="0" value="30">
+  <label for="iAtu">Capturas atuais</label>
+  <input type="number" id="iAtu" min="0" value="42">
+  <label for="iCusto">Custo total (R$)</label>
+  <input type="number" id="iCusto" min="0" step="0.01" value="42257.13">
+  <label for="iArea">Área monitorada (hectares)</label>
+  <input type="number" id="iArea" min="0" value="120">
+</form>
+<div class="resultado" id="out-ind"></div>
+
+<!-- ===== 3. CUSTOS ===== -->
+<h2>3. Custos mensais</h2>
+<form oninput="custos()" onsubmit="return false">
+  <label for="sCD">Cientista de Dados (R$)</label>
+  <input type="number" id="sCD" min="0" step="0.01" value="10763.70">
+  <label for="sED">Engenheiro de Dados (R$)</label>
+  <input type="number" id="sED" min="0" step="0.01" value="14719.43">
+  <label for="sML">Engenheiro de Machine Learning (R$)</label>
+  <input type="number" id="sML" min="0" step="0.01" value="15274.00">
+  <label for="oTec">Tecnologia e armazenamento (R$)</label>
+  <input type="number" id="oTec" min="0" step="0.01" value="500">
+  <label for="oDes">Deslocamento (R$)</label>
+  <input type="number" id="oDes" min="0" step="0.01" value="400">
+  <label for="oEqu">Equipamentos e manutenção (R$)</label>
+  <input type="number" id="oEqu" min="0" step="0.01" value="600">
+  <label for="meses">Meses de projeto</label>
+  <input type="number" id="meses" min="1" value="4">
+</form>
+<div class="resultado" id="out-custo"></div>
+
+<p class="aviso">Simulação didática baseada no relatório final. Os pesos e limites do risco são hipóteses de estudo e precisam ser validados com dados reais de campo e um engenheiro agrônomo. Capturar uma mariposa não prova que ela vai chegar à lavoura.</p>
+
+<script src="script.js"></script>
+</body>
+</html>

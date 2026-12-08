@@ -1,0 +1,14 @@
+body { font-family: Arial, sans-serif; max-width: 800px; margin: 20px auto; padding: 0 16px; background: white; color: black; }
+h1 { font-size: 26px; }
+h2 { border-bottom: 2px solid black; padding-bottom: 4px; margin-top: 32px; }
+form { border: 1px solid black; padding: 10px; }
+label { display: block; margin-top: 8px; font-weight: bold; }
+input, select { width: 100%; padding: 4px; font-size: 16px; box-sizing: border-box; }
+.resultado { border: 1px solid black; padding: 10px; margin-top: 10px; background: #f2f2f2; }
+.semaforo { font-size: 20px; padding: 10px; border: 2px solid black; margin-bottom: 8px; }
+.verde { background: #b6e8b6; }
+.amarelo { background: #fff0a0; }
+.vermelho { background: #f4b0b0; }
+table { border-collapse: collapse; width: 100%; }
+td, th { border: 1px solid black; padding: 4px; text-align: left; }
+.aviso { font-size: 13px; margin-top: 30px; }
